@@ -1,6 +1,6 @@
 cask "pickle-app" do
-  version "1.1.0,202612100416"
-  sha256 "7b7bd678c539bace082f079a7a6e7a3a3ab1577ef95267c9745fc08548056a7e"
+  version "1.1.3,202612121125"
+  sha256 "c52fd0e85811c33de742c2d29748f734f3eaef445ce990bd57c25e3f6bc9bf7f"
 
   url "https://downloads.pickle.com/prod/macos/arm64/#{version.csv.second}/Pickle-#{version.csv.first}-Installer.dmg"
   name "Pickle"
