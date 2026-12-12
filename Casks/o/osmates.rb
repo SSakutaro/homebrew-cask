@@ -25,10 +25,12 @@ cask "osmates" do
         "com.osmates.OSMates.Remote",
       ],
       trash:     [
+        "~/Library/Application Support/OSMates",
         "~/Library/Caches/com.osmates.OSMates*",
         "~/Library/Caches/OSMates",
-        "~/Library/HTTPStorages/com.osmates.OSMates*",
-        "~/Library/Preferences/com.osmates.OSMates*.plist",
-        "~/Library/Saved Application State/com.osmates.OSMates*.savedState",
+        "~/Library/HTTPStorages/com.osmates.OSMates",
+        "~/Library/Preferences/com.osmates.OSMates.Daemon.plist",
+        "~/Library/Preferences/com.osmates.OSMates.plist",
+        "~/Library/Preferences/com.osmates.OSMates.Worker.plist",
       ]
 end
